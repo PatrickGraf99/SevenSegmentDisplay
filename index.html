@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="styles.css" />
+        <title>Document</title>
+    </head>
+    <body>
+        <div class="content">
+            <div class="hours-ten number">
+                <div class="top">
+                    <div id="seg00" class="horizontal segment up"></div>
+                </div>
+                <div class="upper">
+                    <div id="seg01" class="vertical segment left"></div>
+                    <div id="seg02" class="vertical segment right"></div>
+                </div>
+                <div class="center">
+                    <div id="seg03" class="horizontal segment middle"></div>
+                </div>
+                <div class="lower">
+                    <div id="seg04" class="vertical segment left"></div>
+                    <div id="seg05" class="vertical segment right"></div>
+                </div>
+                <div class="bottom">
+                    <div id="seg06" class="horizontal segment down"></div>
+                </div>
+            </div>
+
+            <div class="hours-one number">
+                <div class="top">
+                    <div id="seg10" class="horizontal segment up"></div>
+                </div>
+                <div class="upper">
+                    <div id="seg11" class="vertical segment left"></div>
+                    <div id="seg12" class="vertical segment right active"></div>
+                </div>
+                <div class="center">
+                    <div id="seg13" class="horizontal segment middle"></div>
+                </div>
+                <div class="lower">
+                    <div id="seg14" class="vertical segment left"></div>
+                    <div id="seg15" class="vertical segment right active"></div>
+                </div>
+                <div class="bottom">
+                    <div id="seg16" class="horizontal segment down"></div>
+                </div>
+            </div>
+            <div class="dividers">
+            <div class="divider top"></div>
+            <div class="divider bottom"></div>
+            </div>
+
+            <div class="minutes-ten number">
+                <div class="top">
+                    <div id="seg20" class="horizontal segment up active"></div>
+                </div>
+                <div class="upper">
+                    <div id="seg21" class="vertical segment left active"></div>
+                    <div id="seg22" class="vertical segment right active"></div>
+                </div>
+                <div class="center">
+                    <div id="seg23" class="horizontal segment middle"></div>
+                </div>
+                <div class="lower">
+                    <div id="seg24" class="vertical segment left active"></div>
+                    <div id="seg25" class="vertical segment right active"></div>
+                </div>
+                <div class="bottom">
+                    <div id="seg26" class="horizontal segment down active"></div>
+                </div>
+            </div>
+            <div class="minutes-one number">
+                <div class="top">
+                    <div id="seg30" class="horizontal segment up active"></div>
+                </div>
+                <div class="upper">
+                    <div id="seg31" class="vertical segment left active"></div>
+                    <div id="seg32" class="vertical segment right active"></div>
+                </div>
+                <div class="center">
+                    <div id="seg33" class="horizontal segment middle"></div>
+                </div>
+                <div class="lower">
+                    <div id="seg34" class="vertical segment left active"></div>
+                    <div id="seg35" class="vertical segment right active"></div>
+                </div>
+                <div class="bottom">
+                    <div id="seg36" class="horizontal segment down active"></div>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script src="scripts.js" type="text/javascript"></script>
+    <script>
+        window.onload = updateLoop()
+    </script>
+</html>
